@@ -1,4 +1,5 @@
-AI-Driven Spam Detection & Filtering
+**AI-Driven Spam Detection & Filtering**
+
 📌 Project Overview
 
 The AI-Driven Spam Detection & Filtering project is a machine learning application designed to automatically classify emails as spam or ham (legitimate email).
