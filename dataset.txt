@@ -1,0 +1,49 @@
+email,label
+"Make money fast! Click here",spam
+"Hello, how are you?",ham
+"Free trial offer! Sign up now",spam
+"Meeting invitation: Thursday at 2 PM",ham
+"Your account has been compromised. Click to reset password",spam
+"Thanks for your order! Tracking info inside",ham
+"Win a free iPhone! Enter now",spam
+"New job opportunity: Software Engineer",ham
+"Get rich quick! Invest now",spam
+"Hello, this is a test email",ham
+"Click here to claim your prize",spam
+"Meeting reminder: Friday at 10 AM",ham
+"Your email account will be closed if you don't respond",spam
+"Welcome to our newsletter! Subscribe now",ham
+"Earn extra cash from home",spam
+"Meeting agenda: Monday at 3 PM",ham
+"Act now: Limited stock available",spam
+"Project kickoff: Welcome!",ham
+"You've been selected for a prize",spam
+"Monthly report: January results",ham
+"Immediate action required: Account suspension",spam
+"Office party this Friday",ham
+"Limited time bonus offer",spam
+"Reminder: Upcoming event",ham
+"Exclusive reward for you",spam
+
+                                                                                 
+"Team meeting: Wednesday at 11 AM",ham
+"Your account is at risk",spam
+"Invitation: Online workshop",ham
+"Special discount just for you",spam
+"Feedback needed: Survey inside",hamSSSSS
+"Exclusive deal! Limited time offer",spam
+"Hi, just checking in",ham
+"Congratulations! You've won a gift card",spam
+"Project update: Please review",ham
+"Special promotion: 50% off",spam
+"Monthly newsletter: February edition",ham
+"Urgent: Verify your account now",spam
+"Team outing next Friday",ham
+"Cash prize waiting for you",spam
+"Welcome aboard! Introduction and next steps",ham
+"Claim your reward now",spam
+"Reminder: Submit your report by tomorrow",ham
+"Alert: Security warning",spam
+"Invitation: Webinar on productivity tips",ham
+"Bonus points offer! Redeem now",spam
+"Feedback requested: How are we doing?",ham
