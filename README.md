@@ -1,4 +1,4 @@
-#AI-Driven Spam Detection & Filtering
+**AI-Driven Spam Detection & Filtering**
 
 📌 Project Overview
 
